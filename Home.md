@@ -1,17 +1,16 @@
-## Welcome to the laravel-file-generator wiki!
 The following commands are provided by the "laravel-file-generator" package. The most of them are based upon their original Artisan equivalent provided by Laravel applications.
 
-* ConsoleMakeCommand: `php artisan make:command`
-* ControllerMakeCommand: `php artisan make:controller`
-* JobMakeCommand: `php artisan make:job`
-* ListenerMakeCommand: `php artisan make:listener`
-* MailMakeCommand: `php artisan make:mail`
-* MiddlewareMakeCommand: `php artisan make:middleware`
-* ModelMakeCommand: `php artisan make:model`
-* NotificationMakeCommand: `php artisan make:notification`
-* PolicyMakeCommand: `php artisan make:policy`
-* ProviderMakeCommand: `php artisan make:provider`
-* RequestMakeCommand: `php artisan make:request`
-* ResourceMakeCommand: `php artisan make:resource`
-* SeederMakeCommand: `php artisan make:seeder`
-* TestMakeCommand: `php artisan make:test`
+* [ConsoleMakeCommand: `php artisan make:command`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ConsoleMakeCommand)
+* [ControllerMakeCommand: `php artisan make:controller`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ControllerMakeCommand)
+* [JobMakeCommand: `php artisan make:job`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/JobMakeCommand)
+* [ListenerMakeCommand: `php artisan make:listener`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ListenerMakeCommand)
+* [MailMakeCommand: `php artisan make:mail`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/MailMakeCommand)
+* [MiddlewareMakeCommand: `php artisan make:middleware`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/MiddlewareMakeCommand)
+* [ModelMakeCommand: `php artisan make:model`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ModelMakeCommand)
+* [NotificationMakeCommand: `php artisan make:notification`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/NotificationMakeCommand)
+* [PolicyMakeCommand: `php artisan make:policy`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/PolicyMakeCommand)
+* [ProviderMakeCommand: `php artisan make:provider`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ProviderMakeCommand)
+* [RequestMakeCommand: `php artisan make:request`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/RequestMakeCommand)
+* [ResourceMakeCommand: `php artisan make:resource`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ResourceMakeCommand)
+* [SeederMakeCommand: `php artisan make:seeder`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/SeederMakeCommand)
+* [TestMakeCommand: `php artisan make:test`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/TestMakeCommand)
