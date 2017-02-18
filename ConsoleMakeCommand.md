@@ -1,12 +1,13 @@
 Creates a new Artisan command.
-#### Usage
+
+### Usage
     php artisan make:command [options] [--] <name>
-#### Arguments
+### Arguments
 | Argument  | Description             | Note     |
 | --------- | ----------------------- | -------- |
 | name      | The name of the command | Required |
 
-#### Options
+### Options
 | Option                         | Description                                   | Default      |
 | ------------------------------ | --------------------------------------------- | ------------ |
 | --command[=COMMAND]            | The terminal command that should be assigned  | command:name |
@@ -19,7 +20,9 @@ Creates a new Artisan command.
 |     --env[=ENV]                | The environment the command should run under  |              |
 | -v&#124;vv&#124;vvv, --verbose | Increase the verbosity of messages            |              |
 
-#### Stubs
+### Stubs
+This table gives you an overview when which stub file is used as a template to create the php file.
+
 | Stub         | Command Restriction  |         
 | ------------ | -------------------- |
 | console.stub | Always used          | 
