@@ -1,4 +1,4 @@
-Creates a new policy class.
+Creates a new policy class. Also inserts an entry for the policy in the `$policies` array of the application's `AuthServiceProvider` (as specified in the config file) when option `-m, --model[=MODEL]` is provided.
 
 ### Usage
     php artisan make:policy [options] [--] <name>
