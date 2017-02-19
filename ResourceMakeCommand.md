@@ -1,4 +1,4 @@
-Creates a new controller class, model class, policy class and a request class for the specified name.
+Creates a new controller class, model class, policy class and a request class for the specified name. Also creates an entry for the resource routes to the controller methods in the application's `web.php` routes file (as specified in the config file).
 
 ### Usage
     php artisan make:resource <name>
