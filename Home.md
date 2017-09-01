@@ -2,6 +2,8 @@ The following commands are provided by the "laravel-file-generator" package. The
 
 * [ConsoleMakeCommand: `php artisan make:command`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ConsoleMakeCommand)
 * [ControllerMakeCommand: `php artisan make:controller`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ControllerMakeCommand)
+* [EventGenerateCommand: `php artisan event:generate`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/EventGenerateCommand)
+* [EventMakeCommand: `php artisan make:event`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/EventMakeCommand)
 * [JobMakeCommand: `php artisan make:job`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/JobMakeCommand)
 * [ListenerMakeCommand: `php artisan make:listener`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ListenerMakeCommand)
 * [MailMakeCommand: `php artisan make:mail`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/MailMakeCommand)
