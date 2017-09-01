@@ -11,6 +11,7 @@ Creates a new event class.
 ### Options
 | Option                         | Description                                            | Default      |
 | ------------------------------ | ------------------------------------------------------ | ------------ |
+| -m, --model[=MODEL]            | Generate an implemented event file for the given model |              |
 | -h, --help                     | Display a help message                                 |              |
 | -q, --quiet                    | Do not output any message                              |              |
 | -V, --version                  | Display this application version                       |              |
@@ -23,7 +24,8 @@ Creates a new event class.
 ### Stubs
 This table gives you an overview when which stub file is used as a template to create the php file.
 
-| Stub                      | Command Restriction  |         
-| ------------------------- | -------------------- |
-| event.stub                | Always used          |
+| Stub                      | Command Restriction                              |         
+| ------------------------- | ------------------------------------------------ |
+| event.stub                | Used when option -m, --model[=MODEL] is provided |
+| event.plain.stub          | Used when none of the above options is provided  |    
 
