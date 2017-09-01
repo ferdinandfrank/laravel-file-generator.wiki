@@ -1,7 +1,7 @@
 Creates a new event class.
 
 ### Usage
-    php artisan make:event <name>
+    php artisan make:event [options] [--] <name>
 
 ### Arguments
 | Argument  | Description               | Note     |
