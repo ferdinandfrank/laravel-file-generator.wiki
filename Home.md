@@ -1,4 +1,4 @@
-The following commands are provided by the "laravel-file-generator" package. The most of them are based upon their original Artisan equivalent provided by Laravel applications.
+The following commands are provided by the "laravel-file-generator" package. The most of them are based upon their original Artisan equivalent provided by Laravel applications. These commands give you the option to create PHP classes and files based on the template provided on the corresponding `stub` files.
 
 * [ConsoleMakeCommand: `php artisan make:command`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ConsoleMakeCommand)
 * [ControllerMakeCommand: `php artisan make:controller`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ControllerMakeCommand)
@@ -8,6 +8,7 @@ The following commands are provided by the "laravel-file-generator" package. The
 * [ListenerMakeCommand: `php artisan make:listener`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ListenerMakeCommand)
 * [MailMakeCommand: `php artisan make:mail`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/MailMakeCommand)
 * [MiddlewareMakeCommand: `php artisan make:middleware`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/MiddlewareMakeCommand)
+* [MigrationMakeCommand: `php artisan make:migration`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/MigrationMakeCommand)
 * [ModelMakeCommand: `php artisan make:model`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ModelMakeCommand)
 * [NotificationMakeCommand: `php artisan make:notification`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/NotificationMakeCommand)
 * [PolicyMakeCommand: `php artisan make:policy`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/PolicyMakeCommand)
