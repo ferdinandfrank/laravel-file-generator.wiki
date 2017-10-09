@@ -2,7 +2,7 @@ Creates a new Observer class.
 [More information about Observers in Laravel...](https://laravel.com/docs/master/eloquent#observers)
 
 ### Usage
-    php artisan make:controller [options] [--] <name>
+    php artisan make:observer [options] [--] <name>
 ### Arguments
 | Argument  | Description               | Note     |
 | --------- | ------------------------- | -------- |
