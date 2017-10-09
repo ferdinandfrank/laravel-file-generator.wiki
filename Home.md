@@ -11,6 +11,7 @@ The following commands are provided by the "laravel-file-generator" package. The
 * [MigrationMakeCommand: `php artisan make:migration`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/MigrationMakeCommand)
 * [ModelMakeCommand: `php artisan make:model`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ModelMakeCommand)
 * [NotificationMakeCommand: `php artisan make:notification`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/NotificationMakeCommand)
+* [ObserverMakeCommand: `php artisan make:observer`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ObserverMakeCommand)
 * [PolicyMakeCommand: `php artisan make:policy`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/PolicyMakeCommand)
 * [ProviderMakeCommand: `php artisan make:provider`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ProviderMakeCommand)
 * [RequestMakeCommand: `php artisan make:request`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/RequestMakeCommand)
