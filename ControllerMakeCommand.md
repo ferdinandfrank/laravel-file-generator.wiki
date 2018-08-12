@@ -12,7 +12,7 @@ Creates a new controller class.
 | ------------------------------ | ------------------------------------------------------ | ------------ |
 | -m, --model[=MODEL]            | Generate a resource controller for the given model     |              |
 | -r, --resource                 | Generate a resource controller class                   |              |
-| -i, --implement[=IMPLEMENT]    | Generate an implemented controller for the given model |              |
+| --implement[=IMPLEMENT]    | Generate an implemented controller for the given model |              |
 | -h, --help                     | Display a help message                                 |              |
 | -q, --quiet                    | Do not output any message                              |              |
 | -V, --version                  | Display this application version                       |              |
