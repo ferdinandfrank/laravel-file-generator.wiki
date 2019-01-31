@@ -1,8 +1,5 @@
 The following commands are provided by the "laravel-file-generator" package. The most of them are based upon their original Artisan equivalent provided by Laravel applications. These commands give you the option to create PHP classes and files based on the template provided on the corresponding `stub` files.
 
-**Important:** Laravel's native command `make:resource` is represented by the command `make:api-resource` in this package.
-
-* [ApiResourceMakeCommand: `php artisan make:api-resource`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ApiResourceMakeCommand)
 * [ConsoleMakeCommand: `php artisan make:command`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ConsoleMakeCommand)
 * [ControllerMakeCommand: `php artisan make:controller`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/ControllerMakeCommand)
 * [EventGenerateCommand: `php artisan event:generate`](https://github.com/ferdinandfrank/laravel-file-generator/wiki/EventGenerateCommand)
